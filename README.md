@@ -1,20 +1,60 @@
-# React + Vite
+# Campus Event Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A responsive Campus Event Management System built using **React, Vite, and Tailwind CSS**.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Browse and explore campus events.
+- Search and filter events.
+- View event details.
+- Register for events.
+- Manage event registrations.
+- Admin dashboard to manage events.
+- Store event and registration data using Local Storage.
+- Lazy loading for improved performance.
+- Responsive user interface.
 
-## React Compiler
+## Technologies Used
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React.js
+- Vite
+- Tailwind CSS
+- React Router DOM
+- JavaScript
+- Browser Local Storage
 
-## Expanding the ESLint configuration
+## Installation and Setup
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. Clone the repository:
 
-# campus-event-management-system
+   ```bash
+   git clone https://github.com/Sannnveee/campus-event-management-system.git
+   ```
 
-Campus Event Management System using React, Vite and Tailwind CSS.
+2. Navigate to the project folder:
+
+   ```bash
+   cd campus-event-management-system
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open the local URL shown in your terminal.
+
+## Build
+
+To create a production build, run:
+
+```bash
+npm run build
+```
